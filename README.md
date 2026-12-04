@@ -160,8 +160,8 @@ Custom:
 
 ### Windows Terminal
 
-tmux 3.4+ enables clickable links for clients using the `ms-terminal`
-terminfo entry. When Windows Terminal
+tmux enables clickable links on 3.4+ and tab and taskbar progress on 3.7+
+for clients using the `ms-terminal` terminfo entry. When Windows Terminal
 reports `TERM=xterm-256color`, you can select that entry for a single attachment.
 
 ```console

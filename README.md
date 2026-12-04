@@ -157,6 +157,9 @@ Custom:
 - `Control + a` then `M` to switch to `main-vertical` layout with the main pane at 50% width.
 - `Control + a` then `t` to open a popup shell (80% of screen, 3.2+).
 - `Control + a` then `g` to open a popup with `git log --oneline --graph` (3.2+).
+- `Control + a` then `*` to create a floating pane (3.7+).
+- `Control + a` then `@` to toggle between floating and tiled, or `G` then an arrow key to move a floating pane (3.8+).
+- `Control + a` then `Tab` to switch windows or `Shift-Tab` to switch sessions (3.8+).
 
 ### Windows Terminal
 

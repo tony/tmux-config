@@ -171,6 +171,15 @@ reports `TERM=xterm-256color`, you can select that entry for a single attachment
 $ TERM=ms-terminal tmux attach
 ```
 
+## Testing
+
+With mise 2026.11.13 or newer, run the config on a private socket for each
+release and preview offered by `libtmux/mise-tmux`.
+
+```console
+$ sh tests/config.sh
+```
+
 ## More configs / Tools
 
 - _Save / Load your tmux workspaces through JSON or YAML_ with

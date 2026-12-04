@@ -158,6 +158,16 @@ Custom:
 - `Control + a` then `t` to open a popup shell (80% of screen, 3.2+).
 - `Control + a` then `g` to open a popup with `git log --oneline --graph` (3.2+).
 
+### Windows Terminal
+
+tmux 3.4+ enables clickable links for clients using the `ms-terminal`
+terminfo entry. When Windows Terminal
+reports `TERM=xterm-256color`, you can select that entry for a single attachment.
+
+```console
+$ TERM=ms-terminal tmux attach
+```
+
 ## More configs / Tools
 
 - _Save / Load your tmux workspaces through JSON or YAML_ with
